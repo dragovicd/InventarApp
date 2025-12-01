@@ -1,0 +1,11 @@
+<resources>
+    <!-- Naziv aplikacije -->
+    <string name="app_name">InventarApp</string>
+
+    <!-- Opcije za status artikla -->
+    <string-array name="status_options">
+        <item>U upotrebi</item>
+        <item>Oštećeno</item>
+    </string-array>
+
+</resources>

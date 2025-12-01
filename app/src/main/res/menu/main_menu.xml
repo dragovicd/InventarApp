@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_view_list"
+        android:title="📋 Pregled"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_sync"
+        android:title="🔄 Sinhronizuj"
+        android:showAsAction="always" />
+
+
+
+    <item
+        android:id="@+id/menu_sync_radnik"
+        android:title="🔄 Sync Radnik"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_sync_lokacija"
+        android:title="🔄 Sync Lokacija"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_sync_os"
+        android:title="🔄 Sync Osnovna Sredstva"
+        android:showAsAction="never" />
+
+    <!-- ⭐ NOVO DODANO — MENI ZA KORISNIKE -->
+
+    <item
+        android:id="@+id/menu_korisnici"
+        android:title="👤 Korisnici"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_settings"
+        android:title="⚙️ Postavke"
+        android:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_logout"
+        android:title="🚪 Odjava"
+        android:showAsAction="never" />
+
+
+
+
+</menu>

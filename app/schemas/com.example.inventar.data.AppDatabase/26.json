@@ -1,0 +1,222 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 26,
+    "identityHash": "47c5f4fe6c287a84b9ee9c43a3e31819",
+    "entities": [
+      {
+        "tableName": "inventar_mob",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `barcode` TEXT NOT NULL, `quantity` INTEGER NOT NULL, `location` TEXT, `status` TEXT, `timestamp` INTEGER NOT NULL, `deleted` INTEGER NOT NULL, `is_synced` INTEGER NOT NULL, `radnikR` TEXT, `assignedLocation` TEXT, `device_index_id` TEXT, `image_location` TEXT)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "barcode",
+            "columnName": "barcode",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "quantity",
+            "columnName": "quantity",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "location",
+            "columnName": "location",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "status",
+            "columnName": "status",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "timestamp",
+            "columnName": "timestamp",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "deleted",
+            "columnName": "deleted",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "isSynced",
+            "columnName": "is_synced",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "radnikR",
+            "columnName": "radnikR",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "assignedLocation",
+            "columnName": "assignedLocation",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "deviceIndexId",
+            "columnName": "device_index_id",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "imageLocation",
+            "columnName": "image_location",
+            "affinity": "TEXT",
+            "notNull": false
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "radnik",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`radnikR` TEXT NOT NULL, `radnikIme` TEXT, PRIMARY KEY(`radnikR`))",
+        "fields": [
+          {
+            "fieldPath": "radnikR",
+            "columnName": "radnikR",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "radnikIme",
+            "columnName": "radnikIme",
+            "affinity": "TEXT",
+            "notNull": false
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "radnikR"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "osnovna_sredstva_lokacija",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`sifraOS` TEXT NOT NULL, `naziv` TEXT, `opis` TEXT, PRIMARY KEY(`sifraOS`))",
+        "fields": [
+          {
+            "fieldPath": "sifraOS",
+            "columnName": "sifraOS",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "naziv",
+            "columnName": "naziv",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "opis",
+            "columnName": "opis",
+            "affinity": "TEXT",
+            "notNull": false
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "sifraOS"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "osnovna_sredstva_lista",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`inventarniBroj` TEXT NOT NULL, `opisObjekta` TEXT, PRIMARY KEY(`inventarniBroj`))",
+        "fields": [
+          {
+            "fieldPath": "inventarniBroj",
+            "columnName": "inventarniBroj",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "opisObjekta",
+            "columnName": "opisObjekta",
+            "affinity": "TEXT",
+            "notNull": false
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "inventarniBroj"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "korisnici",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `radnikR` TEXT NOT NULL, `lozinka` TEXT NOT NULL, `privilegija` INTEGER NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "radnikR",
+            "columnName": "radnikR",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lozinka",
+            "columnName": "lozinka",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "privilegija",
+            "columnName": "privilegija",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      }
+    ],
+    "views": [],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '47c5f4fe6c287a84b9ee9c43a3e31819')"
+    ]
+  }
+}

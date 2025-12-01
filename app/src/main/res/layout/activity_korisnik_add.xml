@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/txtRadnikR"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Radnik R" />
+
+    <EditText
+        android:id="@+id/txtLozinka"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:inputType="textPassword"
+        android:hint="Lozinka" />
+
+    <Spinner
+        android:id="@+id/spnPrivilegija"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/btnSaveUser"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dodaj korisnika"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Postojeći korisnici:"
+        android:textStyle="bold"
+        android:paddingTop="20dp" />
+
+    <ListView
+        android:id="@+id/listKorisnici"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

@@ -1,0 +1,6 @@
+<resources>
+    <string-array name="privilegije_array">
+        <item>Admin</item>
+        <item>Korisnik</item>
+    </string-array>
+</resources>

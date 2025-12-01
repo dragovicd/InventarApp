@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarOS"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        android:title="Sync Osnovnih Sredstava"
+        android:titleTextColor="@android:color/white" />
+
+    <!-- Status text -->
+    <TextView
+        android:id="@+id/txtStatusOS"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status: spremno"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Progress -->
+    <ProgressBar
+        android:id="@+id/progressOS"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:max="100" />
+
+    <!-- Sync Button -->
+    <Button
+        android:id="@+id/btnSyncOS"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pokreni sinhronizaciju"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

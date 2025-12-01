@@ -1,0 +1,17 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Siva pozadina -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#e0e0e0" />
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+
+    <!-- Ikonica kamere u sredini -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@android:drawable/ic_menu_camera"
+            android:tint="#808080" />
+    </item>
+</layer-list>
